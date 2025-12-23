@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DevartOracleRepro", "DevartOracleRepro.csproj", "{1306A495-5AF0-CC6C-3ECE-B0CB2A6F185D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1306A495-5AF0-CC6C-3ECE-B0CB2A6F185D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1306A495-5AF0-CC6C-3ECE-B0CB2A6F185D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1306A495-5AF0-CC6C-3ECE-B0CB2A6F185D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1306A495-5AF0-CC6C-3ECE-B0CB2A6F185D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5FD57C16-FCA5-44AC-8D71-0D725E2C4FCB}
+	EndGlobalSection
+EndGlobal
